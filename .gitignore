@@ -1,6 +1,42 @@
+﻿# Python
 __pycache__/
 *.py[cod]
-.venv/
+*.so
+*.egg-info/
+dist/
+build/
 .pytest_cache/
-checkpoints/
-outputs/
+
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# 大文件目录：忽略内容，保留目录结构
+checkpoints/*
+!checkpoints/.gitkeep
+datasets/*
+!datasets/.gitkeep
+outputs/*
+!outputs/.gitkeep
+
+# 模型权重与数据文件
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.h5
+*.npy
+*.npz
+
+# 密钥
+.env
+*.key
+
+# 系统文件
+.DS_Store
+Thumbs.db
